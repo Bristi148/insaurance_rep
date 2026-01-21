@@ -1,7 +1,4 @@
-# =========================================================
-# Medical Insurance Cost Prediction
-# Tasks 5 to 11 – Complete ML Pipeline
-# =========================================================
+
 
 import pandas as pd
 import numpy as np
